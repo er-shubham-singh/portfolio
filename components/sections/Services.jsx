@@ -46,7 +46,7 @@ export default function Services({ hideHeading = false }) {
 
         {/* CoreCodeX Co-Founder Studio Strip */}
         <Reveal className={hideHeading ? "mb-8" : "mt-10 mb-8"}>
-          <Card className="p-5 sm:p-7">
+          <Card className="p-4 sm:p-7">
             <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
               <div className="max-w-2xl">
                 <div className="flex flex-wrap items-center gap-2.5">
@@ -70,12 +70,12 @@ export default function Services({ hideHeading = false }) {
           </Card>
         </Reveal>
 
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((service, index) => {
             const Icon = ICON_MAP[service.iconName] || Layers;
             return (
-              <Reveal key={service.id} delay={index * 0.05}>
-                <Card className="flex h-full flex-col justify-between p-5 sm:p-6">
+              <Reveal key={service.id} delay={index * 0.05} className="min-w-0">
+                <Card className="flex h-full flex-col justify-between p-4 sm:p-6">
                   <div>
                     <div className="flex items-start justify-between gap-3">
                       <MotionIcon3D size="md" floatDelay={index * 0.28}>

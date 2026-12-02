@@ -23,12 +23,12 @@ export default function About({ hideHeading = false }) {
           <div
             className={
               hideHeading
-                ? "grid items-center gap-8 lg:grid-cols-12 lg:gap-10"
-                : "mt-12 grid items-center gap-8 lg:grid-cols-12 lg:gap-10"
+                ? "grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10"
+                : "mt-10 grid grid-cols-1 items-center gap-8 sm:mt-12 lg:grid-cols-12 lg:gap-10"
             }
           >
           {/* Portrait card */}
-          <Reveal className="lg:col-span-4">
+          <Reveal className="min-w-0 lg:col-span-4">
             <div className="relative rounded-2xl bg-gradient-to-b from-indigo-400/50 via-cyan-400/30 to-transparent p-[1px] shadow-glow">
               <div className="overflow-hidden rounded-2xl bg-white dark:bg-[#0F1322] p-3">
                 <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-[#0B0E17]">
@@ -67,7 +67,7 @@ export default function About({ hideHeading = false }) {
           </Reveal>
 
           {/* Story & Working Principles */}
-          <div className="space-y-8 lg:col-span-8">
+          <div className="min-w-0 space-y-8 lg:col-span-8">
             <Reveal delay={0.05} className="space-y-4">
               {PROFILE.about.paragraphs.map((paragraph) => (
                 <p
@@ -83,9 +83,9 @@ export default function About({ hideHeading = false }) {
               <h3 className="font-display text-sm font-semibold uppercase tracking-widest text-indigo-600 dark:text-cyan-400">
                 What working with me looks like
               </h3>
-              <div className="mt-4 grid gap-4 sm:grid-cols-3">
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
                 {PROFILE.about.highlights.map((item, idx) => (
-                  <Card key={item.title} className="p-5">
+                  <Card key={item.title} className="p-4 sm:p-5">
                     <div className="flex items-center gap-2.5 text-slate-900 dark:text-slate-100">
                       <MotionIcon3D
                         size="xs"
@@ -132,10 +132,10 @@ export default function About({ hideHeading = false }) {
             </Badge>
           </div>
 
-          <div className="mt-10 grid gap-5 md:grid-cols-2">
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-10 sm:gap-5 md:grid-cols-2">
             {PROFILE.about.experience.map((exp, idx) => (
-              <Reveal key={`${exp.company}-${exp.period}`} delay={idx * 0.06}>
-                <Card className="flex h-full flex-col justify-between p-5 sm:p-6">
+              <Reveal key={`${exp.company}-${exp.period}`} delay={idx * 0.06} className="min-w-0">
+                <Card className="flex h-full flex-col justify-between p-4 sm:p-6">
                   <div>
                     <div className="flex items-center justify-between gap-2">
                       <MotionIcon3D

@@ -68,7 +68,7 @@ export default function HomeHighlights() {
       <section className="border-y border-indigo-200/60 bg-indigo-50/75 py-12 dark:border-indigo-500/15 dark:bg-[#0C1222]/90 md:border-y-0 md:bg-transparent md:dark:bg-transparent sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <Card className="p-5 sm:p-8">
+            <Card className="p-4 sm:p-8">
               {/* Top Company Identity Row */}
               <div className="flex flex-col gap-5 border-b border-slate-200/70 dark:border-white/[0.08] pb-6 lg:flex-row lg:items-center lg:justify-between">
                 <div className="max-w-2xl">
@@ -109,7 +109,7 @@ export default function HomeHighlights() {
               </div>
 
               {/* Quick 6-Pillar Services Grid */}
-              <div className="mt-6 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="mt-6 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
                 {SERVICES.map((service, idx) => {
                   const ServiceIcon = SERVICE_ICONS[service.iconName] || Layers;
                   return (
@@ -164,7 +164,7 @@ export default function HomeHighlights() {
             </Button>
           </div>
 
-          <div className="mt-8 grid gap-4 sm:mt-10 sm:gap-6 md:grid-cols-2">
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-10 sm:gap-6 md:grid-cols-2">
             {flagship.map((project, index) => (
               <ProjectCard key={project.slug} project={project} index={index} />
             ))}
@@ -175,7 +175,7 @@ export default function HomeHighlights() {
       {/* Explore dedicated pages */}
       <section className="border-b border-cyan-200/50 bg-cyan-50/55 py-12 dark:border-cyan-500/10 dark:bg-[#0B1420]/85 md:border-b-0 md:bg-transparent md:dark:bg-transparent sm:py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 sm:gap-5">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 sm:gap-5">
             {EXPLORE_ROUTES.map((item, idx) => {
               const RouteIcon = item.icon;
               return (

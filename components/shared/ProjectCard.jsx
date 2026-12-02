@@ -59,7 +59,7 @@ export default function ProjectCard({ project, index = 0 }) {
           ? undefined
           : { rotateX, rotateY, transformPerspective: 1000 }
       }
-      className="h-full transition-transform duration-200 hover:-translate-y-1"
+      className="h-full w-full min-w-0 transition-transform duration-200 hover:-translate-y-1"
     >
       <Card className="flex h-full flex-col p-3.5 sm:p-6">
         {/* Screenshot preview */}

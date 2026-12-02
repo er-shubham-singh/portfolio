@@ -132,7 +132,7 @@ export default function RootLayout({ children }) {
               className="pointer-events-none fixed inset-0 -z-10 bg-noise"
             />
             <Navbar />
-            <main id="main-content" className="flex-1">
+            <main id="main-content" className="flex-1 overflow-x-clip">
               {children}
             </main>
             <Footer />

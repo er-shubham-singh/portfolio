@@ -76,7 +76,7 @@ export default function Skills() {
           description="Focused, battle-tested technologies across frontend architecture, Node.js APIs, MongoDB schemas, and CI/CD."
         />
 
-        <div className="mt-8 grid gap-4 md:grid-cols-2 sm:gap-5">
+        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 sm:gap-5">
           {SKILL_GROUPS.map((group, index) => {
             const GroupIcon = GROUP_ICONS[group.group] || Braces;
             return (

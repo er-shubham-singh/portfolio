@@ -151,10 +151,10 @@ export default function Contact({ hideHeading = false }) {
           />
         )}
 
-        <div className={hideHeading ? "grid gap-8 lg:grid-cols-12" : "mt-12 grid gap-8 lg:grid-cols-12"}>
+        <div className={hideHeading ? "grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12" : "mt-10 grid grid-cols-1 gap-6 sm:mt-12 sm:gap-8 lg:grid-cols-12"}>
           {/* Contact Form */}
-          <Reveal className="lg:col-span-7">
-            <Card spotlight={false} className="p-6 sm:p-8">
+          <Reveal className="min-w-0 lg:col-span-7">
+            <Card spotlight={false} className="p-4 sm:p-8">
               {status === "success" ? (
                 <motion.div
                   initial={shouldReduceMotion ? false : { opacity: 0, scale: 0.96 }}
@@ -381,8 +381,8 @@ export default function Contact({ hideHeading = false }) {
           </Reveal>
 
           {/* Direct Channels & Resume */}
-          <Reveal delay={0.08} className="space-y-5 lg:col-span-5">
-            <Card className="p-6 sm:p-7">
+          <Reveal delay={0.08} className="min-w-0 space-y-5 lg:col-span-5">
+            <Card className="p-4 sm:p-7">
               <h3 className="font-display text-lg font-semibold text-slate-900 dark:text-slate-100">
                 Direct channels
               </h3>
@@ -395,21 +395,21 @@ export default function Contact({ hideHeading = false }) {
                   href={getWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex min-h-[52px] items-center justify-between rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm font-semibold text-emerald-700 dark:text-emerald-300 transition-colors hover:bg-emerald-500/15"
+                  className="flex min-h-[52px] items-center justify-between gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-3 text-xs font-semibold text-emerald-700 dark:text-emerald-300 transition-colors hover:bg-emerald-500/15 sm:px-4 sm:text-sm"
                 >
-                  <span className="inline-flex items-center gap-2.5">
+                  <span className="inline-flex min-w-0 items-center gap-2">
                     <MotionIcon3D size="xs" tone="emerald">
                       <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                     </MotionIcon3D>
-                    WhatsApp ({PROFILE.phoneDisplay})
+                    <span className="truncate">WhatsApp ({PROFILE.phoneDisplay})</span>
                   </span>
-                  <span className="text-xs">Fastest reply →</span>
+                  <span className="shrink-0 text-[11px] sm:text-xs">Fastest reply →</span>
                 </a>
 
-                <div className="flex flex-wrap gap-2.5">
+                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
                   <a
                     href={`mailto:${PROFILE.email}`}
-                    className="inline-flex min-h-[46px] flex-1 items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-white/10 bg-white/70 dark:bg-white/[0.04] px-4 text-sm font-medium text-slate-800 dark:text-slate-200 transition-colors hover:border-indigo-400/50"
+                    className="inline-flex min-h-[46px] items-center justify-center gap-2 rounded-xl border border-slate-200 dark:border-white/10 bg-white/70 dark:bg-white/[0.04] px-4 text-sm font-medium text-slate-800 dark:text-slate-200 transition-colors hover:border-indigo-400/50"
                   >
                     <MotionIcon3D size="xs">
                       <Mail className="h-3.5 w-3.5" aria-hidden="true" />
@@ -454,11 +454,11 @@ export default function Contact({ hideHeading = false }) {
               </div>
             </Card>
 
-            <Card className="p-6 sm:p-7">
+            <Card className="p-4 sm:p-7">
               <h3 className="font-display text-sm font-semibold uppercase tracking-widest text-slate-500 dark:text-slate-400">
                 Profiles
               </h3>
-              <div className="mt-4 flex flex-wrap gap-3">
+              <div className="mt-4 grid grid-cols-2 gap-3">
                 <a
                   href={PROFILE.github}
                   target="_blank"

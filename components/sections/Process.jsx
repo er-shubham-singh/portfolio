@@ -38,15 +38,19 @@ export default function Process({ hideHeading = false }) {
 
         <div
           ref={timelineRef}
-          className={hideHeading ? "relative pl-8 sm:pl-12" : "relative mt-12 pl-8 sm:pl-12"}
+          className={
+            hideHeading
+              ? "relative pl-0 sm:pl-12"
+              : "relative mt-10 pl-0 sm:mt-12 sm:pl-12"
+          }
         >
-          {/* Background track */}
+          {/* Background track (desktop/tablet) */}
           <div
             aria-hidden="true"
-            className="absolute bottom-4 left-3 top-4 w-0.5 rounded-full bg-slate-200 dark:bg-white/10 sm:left-5"
+            className="hidden sm:block absolute bottom-4 left-5 top-4 w-0.5 rounded-full bg-slate-200 dark:bg-white/10"
           />
 
-          {/* Scroll-driven animated progress line */}
+          {/* Scroll-driven animated progress line (desktop/tablet) */}
           <motion.div
             aria-hidden="true"
             style={
@@ -54,37 +58,37 @@ export default function Process({ hideHeading = false }) {
                 ? { scaleY: 1, originY: 0 }
                 : { scaleY: lineScaleY, originY: 0 }
             }
-            className="absolute bottom-4 left-3 top-4 w-0.5 rounded-full bg-brand-gradient sm:left-5"
+            className="hidden sm:block absolute bottom-4 left-5 top-4 w-0.5 rounded-full bg-brand-gradient"
           />
 
-          <div className="space-y-6">
+          <div className="space-y-4 sm:space-y-6">
             {PROCESS_STEPS.map((item, index) => {
               const StepIcon = STEP_ICONS[index] || Rocket;
               return (
                 <Reveal key={item.step} delay={index * 0.06} className="relative">
-                  {/* Timeline node */}
+                  {/* Timeline node on desktop/tablet */}
                   <div
                     aria-hidden="true"
-                    className="absolute -left-8 top-6 flex h-6 w-6 items-center justify-center rounded-full border border-indigo-500/40 bg-white dark:bg-[#0F1322] text-[10px] font-bold text-indigo-600 dark:text-cyan-400 shadow-sm sm:-left-10 sm:h-7 sm:w-7"
+                    className="hidden sm:flex absolute -left-10 top-6 h-7 w-7 items-center justify-center rounded-full border border-indigo-500/40 bg-white dark:bg-[#0F1322] text-[10px] font-bold text-indigo-600 dark:text-cyan-400 shadow-sm"
                   >
                     {index + 1}
                   </div>
 
-                  <Card className="p-6 sm:p-7">
-                    <div className="flex items-start gap-4">
-                      <MotionIcon3D size="lg" floatDelay={index * 0.35}>
-                        <StepIcon className="h-6 w-6" aria-hidden="true" />
+                  <Card className="p-4 sm:p-7">
+                    <div className="flex items-start gap-3.5 sm:gap-4">
+                      <MotionIcon3D size="md" floatDelay={index * 0.35}>
+                        <StepIcon className="h-5 w-5" aria-hidden="true" />
                       </MotionIcon3D>
-                      <div className="flex-1">
-                        <div className="flex flex-wrap items-center gap-3">
+                      <div className="min-w-0 flex-1">
+                        <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                           <span className="font-mono text-xs font-semibold text-indigo-600 dark:text-cyan-400">
                             STEP {item.step}
                           </span>
-                          <h3 className="font-display text-xl font-semibold text-slate-900 dark:text-slate-100">
+                          <h3 className="font-display text-lg font-semibold text-slate-900 dark:text-slate-100 sm:text-xl">
                             {item.title}
                           </h3>
                         </div>
-                        <p className="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:text-base">
+                        <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:mt-2.5 sm:text-base">
                           {item.description}
                         </p>
                       </div>

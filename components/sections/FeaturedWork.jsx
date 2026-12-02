@@ -132,7 +132,7 @@ export default function FeaturedWork({ hideHeading = false }) {
           </div>
         </div>
 
-        <div className="mt-6 grid gap-4 sm:mt-10 sm:gap-6 md:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-4 sm:mt-10 sm:gap-6 md:grid-cols-2">
           {filteredProjects.map((project, index) => (
             <ProjectCard key={project.slug} project={project} index={index} />
           ))}

@@ -34,7 +34,7 @@ export default function Card({
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       className={cn(
-        "group relative overflow-hidden rounded-2xl glass-surface shadow-sm dark:shadow-card-dark transition-all duration-300 hover:border-indigo-400/40 hover:shadow-glow",
+        "group relative w-full min-w-0 overflow-hidden rounded-2xl glass-surface shadow-sm dark:shadow-card-dark transition-all duration-300 hover:border-indigo-400/40 hover:shadow-glow",
         className
       )}
       {...props}
