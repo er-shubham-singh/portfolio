@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#07090F"/>
+  <rect x="44" y="40" width="1112" height="670" rx="24" fill="#0F1322" stroke="#1E293B" stroke-width="2"/>
+  <rect x="44" y="40" width="1112" height="64" rx="24" fill="#0B0F1C"/>
+  <text x="84" y="79" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="20" font-weight="700">PaxTechs</text>
+  <text x="390" y="78" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Web Apps</text>
+  <text x="490" y="78" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Custom Software</text>
+  <text x="640" y="78" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">SaaS &amp; AI</text>
+  <text x="740" y="78" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Blog</text>
+  <rect x="970" y="54" width="150" height="36" rx="18" fill="url(#paxGrad)"/>
+  <text x="996" y="77" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Book Discovery</text>
+
+  <!-- Hero Content -->
+  <rect x="380" y="148" width="440" height="32" rx="16" fill="#6366F1" fill-opacity="0.16" stroke="#6366F1" stroke-opacity="0.4"/>
+  <text x="424" y="169" fill="#A5B4FC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">BULLRISE TECHNOLOGY DIVISION · PAXTECHS.COM</text>
+  <text x="235" y="242" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="46" font-weight="700">Custom Software, SaaS &amp; AI</text>
+  <text x="310" y="296" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="46" font-weight="700">Built for Growth.</text>
+  <text x="290" y="344" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="18">High-speed websites, mobile apps, and structured technical SEO.</text>
+
+  <!-- Service Cards Grid -->
+  <rect x="92" y="402" width="240" height="256" rx="18" fill="#13192C" stroke="#232C47"/>
+  <rect x="116" y="426" width="40" height="40" rx="10" fill="#6366F1" fill-opacity="0.2"/>
+  <text x="116" y="502" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Web &amp; SaaS</text>
+  <text x="116" y="530" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Next.js platforms and</text>
+  <text x="116" y="550" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">scalable multi-tenant</text>
+  <text x="116" y="570" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">dashboards.</text>
+  <text x="116" y="626" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Dedicated page →</text>
+
+  <rect x="352" y="402" width="240" height="256" rx="18" fill="#13192C" stroke="#232C47"/>
+  <rect x="376" y="426" width="40" height="40" rx="10" fill="#22D3EE" fill-opacity="0.2"/>
+  <text x="376" y="502" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Mobile Apps</text>
+  <text x="376" y="530" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Cross-platform client</text>
+  <text x="376" y="550" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">applications synced to</text>
+  <text x="376" y="570" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">cloud REST APIs.</text>
+  <text x="376" y="626" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Dedicated page →</text>
+
+  <rect x="612" y="402" width="240" height="256" rx="18" fill="#13192C" stroke="#232C47"/>
+  <rect x="636" y="426" width="40" height="40" rx="10" fill="#6366F1" fill-opacity="0.2"/>
+  <text x="636" y="502" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="17" font-weight="700">AI Integration</text>
+  <text x="636" y="530" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Automated workflows,</text>
+  <text x="636" y="550" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">chatbots, and smart</text>
+  <text x="636" y="570" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">lead qualification.</text>
+  <text x="636" y="626" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Dedicated page →</text>
+
+  <rect x="872" y="402" width="240" height="256" rx="18" fill="#13192C" stroke="#232C47"/>
+  <rect x="896" y="426" width="40" height="40" rx="10" fill="#10B981" fill-opacity="0.2"/>
+  <text x="896" y="502" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Technical SEO</text>
+  <text x="896" y="530" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Schema.org, sitemaps,</text>
+  <text x="896" y="550" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">blog CMS &amp; Core Web</text>
+  <text x="896" y="570" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Vitals optimization.</text>
+  <text x="896" y="626" fill="#34D399" font-family="system-ui, sans-serif" font-size="13" font-weight="600">98/100 SEO Score</text>
+
+  <defs>
+    <linearGradient id="paxGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+</svg>

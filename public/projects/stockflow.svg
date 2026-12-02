@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#07090F"/>
+  <rect width="1200" height="750" fill="url(#glow)" opacity="0.55"/>
+  <rect x="44" y="40" width="1112" height="670" rx="24" fill="#0F1322" stroke="#1E293B" stroke-width="2"/>
+  <rect x="44" y="40" width="220" height="670" rx="24" fill="#0B0F1C"/>
+  <rect x="263" y="40" width="1" height="670" fill="#1E293B"/>
+  <circle cx="80" cy="76" r="6" fill="#EF4444" opacity="0.8"/>
+  <circle cx="100" cy="76" r="6" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="120" cy="76" r="6" fill="#10B981" opacity="0.8"/>
+  <rect x="68" y="116" width="172" height="36" rx="10" fill="url(#accent)" opacity="0.18" stroke="#6366F1" stroke-opacity="0.5"/>
+  <text x="86" y="139" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15" font-weight="600">StockFlow ERP</text>
+  <rect x="68" y="176" width="172" height="36" rx="10" fill="#161C31"/>
+  <text x="86" y="199" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Overview</text>
+  <text x="86" y="245" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Sales Orders</text>
+  <text x="86" y="287" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Purchases</text>
+  <text x="86" y="329" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">Stock Ledger</text>
+  <text x="86" y="371" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">GST Reports</text>
+
+  <text x="300" y="92" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="24" font-weight="700">Inventory &amp; Ledger Control</text>
+  <rect x="936" y="64" width="188" height="38" rx="10" fill="url(#accent)"/>
+  <text x="965" y="88" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="600">+ New Invoice</text>
+
+  <!-- KPI Cards -->
+  <rect x="300" y="128" width="196" height="104" rx="16" fill="#13192C" stroke="#232C47"/>
+  <text x="320" y="158" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Monthly Sales</text>
+  <text x="320" y="198" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="26" font-weight="700">₹14.8L</text>
+  <text x="320" y="218" fill="#34D399" font-family="system-ui, sans-serif" font-size="12">+18.4% synced</text>
+
+  <rect x="514" y="128" width="196" height="104" rx="16" fill="#13192C" stroke="#232C47"/>
+  <text x="534" y="158" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Stock Value</text>
+  <text x="534" y="198" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="26" font-weight="700">₹28.2L</text>
+  <text x="534" y="218" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="12">1,420 active SKUs</text>
+
+  <rect x="728" y="128" width="196" height="104" rx="16" fill="#13192C" stroke="#232C47"/>
+  <text x="748" y="158" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Purchase Orders</text>
+  <text x="748" y="198" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="26" font-weight="700">42</text>
+  <text x="748" y="218" fill="#818CF8" font-family="system-ui, sans-serif" font-size="12">6 pending receipt</text>
+
+  <rect x="942" y="128" width="182" height="104" rx="16" fill="#13192C" stroke="#232C47"/>
+  <text x="962" y="158" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">Low Stock</text>
+  <text x="962" y="198" fill="#FBBF24" font-family="system-ui, sans-serif" font-size="26" font-weight="700">7 SKUs</text>
+  <text x="962" y="218" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Auto-alert ready</text>
+
+  <!-- Chart Panel -->
+  <rect x="300" y="254" width="510" height="220" rx="16" fill="#13192C" stroke="#232C47"/>
+  <text x="322" y="286" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Sales vs Purchase Flow</text>
+  <path d="M330 420 C390 360, 440 390, 500 340 C560 290, 620 350, 680 305 C720 278, 760 295, 785 280" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M330 440 C395 415, 450 425, 510 385 C570 355, 625 390, 685 355 C730 330, 760 340, 785 328" stroke="#475569" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+  <!-- Connected Sync Card -->
+  <rect x="830" y="254" width="294" height="220" rx="16" fill="#13192C" stroke="#232C47"/>
+  <text x="852" y="286" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Connected Modules</text>
+  <rect x="852" y="308" width="250" height="36" rx="10" fill="#1A223B"/>
+  <text x="868" y="331" fill="#A5B4FC" font-family="system-ui, sans-serif" font-size="13">Sale #INV-842 → Stock -14</text>
+  <rect x="852" y="356" width="250" height="36" rx="10" fill="#1A223B"/>
+  <text x="868" y="379" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="13">PO #PO-319 → Stock +120</text>
+  <rect x="852" y="404" width="250" height="36" rx="10" fill="#1A223B"/>
+  <text x="868" y="427" fill="#34D399" font-family="system-ui, sans-serif" font-size="13">Ledger Reconciled · 0ms lag</text>
+
+  <!-- Table -->
+  <rect x="300" y="496" width="824" height="184" rx="16" fill="#13192C" stroke="#232C47"/>
+  <text x="322" y="528" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">SKU</text>
+  <text x="450" y="528" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">PRODUCT</text>
+  <text x="720" y="528" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">IN STOCK</text>
+  <text x="880" y="528" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="13">STATUS</text>
+  <line x1="320" y1="544" x2="1104" y2="544" stroke="#1E293B"/>
+  <text x="322" y="576" fill="#CBD5E1" font-family="monospace" font-size="13">SF-1042</text>
+  <text x="450" y="576" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="14">Industrial Valve Brass 2"</text>
+  <text x="720" y="576" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="14">248 units</text>
+  <rect x="880" y="558" width="96" height="26" rx="13" fill="#10B981" fill-opacity="0.16"/>
+  <text x="900" y="575" fill="#34D399" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Healthy</text>
+  <text x="322" y="618" fill="#CBD5E1" font-family="monospace" font-size="13">SF-1089</text>
+  <text x="450" y="618" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="14">Thermal Label Roll 4x6</text>
+  <text x="720" y="618" fill="#FBBF24" font-family="system-ui, sans-serif" font-size="14">14 units</text>
+  <rect x="880" y="600" width="96" height="26" rx="13" fill="#F59E0B" fill-opacity="0.16"/>
+  <text x="896" y="617" fill="#FBBF24" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Reorder</text>
+  <text x="322" y="658" fill="#CBD5E1" font-family="monospace" font-size="13">SF-1104</text>
+  <text x="450" y="658" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="14">Barcode Scanner Pro</text>
+  <text x="720" y="658" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="14">86 units</text>
+  <rect x="880" y="640" width="96" height="26" rx="13" fill="#10B981" fill-opacity="0.16"/>
+  <text x="900" y="657" fill="#34D399" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Healthy</text>
+
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 120) rotate(135) scale(640)">
+      <stop stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#07090F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+</svg>
